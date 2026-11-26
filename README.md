@@ -1,6 +1,5 @@
-### This is a project I created after studying deeply Claude's implementation of a job_queue_with_retries_and_dead_letter ###
+## Raw node HTTP server with Express, Job_queue, retries and DLQ ##
+
+### This project is a vibrant journey into the world of unveiling the truth that commands resilient systems ###
 
 ** Cheers to the beginning of great things 🥂 **
-
-- In-depth personal study
-- Automatic debugging skill building.
